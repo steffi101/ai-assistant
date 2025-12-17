@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.env
+
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# Data files (don't commit embeddings or DB)
+backend/data/*.db
+backend/data/*.json
+!backend/data/seed_data.py
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
